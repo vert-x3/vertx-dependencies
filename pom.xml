@@ -263,11 +263,6 @@
       </dependency>
       <dependency>
         <groupId>io.vertx</groupId>
-        <artifactId>vertx-junit5-rx-java</artifactId>
-        <version>${project.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>io.vertx</groupId>
         <artifactId>vertx-junit5-rx-java2</artifactId>
         <version>${project.version}</version>
       </dependency>
@@ -341,11 +336,6 @@
       </dependency>
       <dependency>
         <groupId>io.vertx</groupId>
-        <artifactId>vertx-rx-java</artifactId>
-        <version>${project.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>io.vertx</groupId>
         <artifactId>vertx-rx-java2</artifactId>
         <version>${project.version}</version>
       </dependency>
@@ -394,11 +384,6 @@
       <dependency>
         <groupId>io.vertx</groupId>
         <artifactId>vertx-auth-oauth2</artifactId>
-        <version>${project.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>io.vertx</groupId>
-        <artifactId>vertx-auth-webauthn</artifactId>
         <version>${project.version}</version>
       </dependency>
       <dependency>
@@ -456,11 +441,6 @@
       <dependency>
         <groupId>io.vertx</groupId>
         <artifactId>vertx-web-client</artifactId>
-        <version>${project.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>io.vertx</groupId>
-        <artifactId>vertx-web-api-contract</artifactId>
         <version>${project.version}</version>
       </dependency>
       <dependency>
